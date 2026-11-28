@@ -4,7 +4,7 @@
 
 **Русский** · [English](README.en.md)
 
-Приложение для подключения по вашей подписке. Сайт: https://app.nyaclient.xyz · Документация для разработчиков: https://docs.nyaclient.xyz
+Приложение для подключения по вашей подписке. Сайт: https://nyaclient.com · Документация для разработчиков: https://docs.nyaclient.com
 
 Пока его нет в App Store и Google Play, скачать можно здесь или на сайте.
 

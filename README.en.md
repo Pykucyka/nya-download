@@ -4,7 +4,7 @@
 
 [Русский](README.md) · **English**
 
-nya is a free app that connects using the subscription from your VPN service. Website: https://app.nyaclient.xyz/en/ · Developer docs: https://docs.nyaclient.xyz/en/
+nya is a free app that connects using the subscription from your VPN service. Website: https://nyaclient.com/en/ · Developer docs: https://docs.nyaclient.com/en/
 
 | Device | File |
 |---|---|
